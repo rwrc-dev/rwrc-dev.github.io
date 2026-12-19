@@ -7,25 +7,26 @@
 <meta name="claude:search" content="여성 퀴어 러닝 크루 RWRC(Rising Women Running Crew)를 소개하는 원페이지 웹사이트입니다. 새벽, 떠오르는 해가 컨셉입니다. 달리는 러너의 흐릿한 모션 사진을 화면 가득 깔고 그 위에 거대한 대문자 제목을 얹었으며, 다음 정기런 날짜, 정기런 두 종류, 장소, 크루 약속, 자주 묻는 질문, 하단 고정 신청 버튼이 있습니다. 동네 런 인증과 월 2회 정기런을 소개하는, 피트니스 클럽 랜딩 페이지 같은 굵은 포스터 스타일입니다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Black+Han+Sans&family=Gothic+A1:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 /* VOICE occasion: 크루 랜딩, 굵고 크게, 자부심 있는 포스터
    IDEA 레이스 사진 한 장 위에 찍힌 대회 포스터: 모션 블러 사진 + 거대한 대문자
    PICTURE 화면 전체를 채우는 달리는 러너 사진, 그 위 제목과 다음 정기런
    COLOUR 검정·노랑·빨강 세 색만. 사진은 흑백, 글자는 흰색, 강조는 노랑과 빨강
-   TYPE Anton(영문 대문자) + Black Han Sans(한글 제목) + Gothic A1 본문
+   TYPE Anton(영문 대문자) + Pretendard 800(한글 제목) + Pretendard 본문
    LAYOUT 첫 화면 사진 풀블리드에 제목 / 폰은 제목→다음 정기런, 사진은 배경 */
 :root{color-scheme:dark;--bg:#0d0d0d;--ink:#f7f4ef;--mut:#b4aea6;--line:#2a2826;--r:#e8413c;--y:#f6d23a}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:70px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Gothic A1",system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Pretendard Variable",Pretendard,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
 img{max-width:100%;display:block}
 .runs-grid img,.place>img,.culture img{filter:grayscale(1) contrast(1.08)}
 a{color:inherit}
 p{margin:0}
 h1,h2,h3{margin:0;font-weight:400;line-height:.95;text-wrap:balance}
-.en{font-family:Anton,"Black Han Sans",sans-serif;text-transform:uppercase;letter-spacing:.005em}
-.ko{font-family:"Black Han Sans","Gothic A1",sans-serif;font-weight:400;letter-spacing:-.01em}
+.en{font-family:Anton,"Pretendard Variable",Pretendard,sans-serif;text-transform:uppercase;letter-spacing:.005em}
+.ko{font-family:"Pretendard Variable",Pretendard,sans-serif;font-weight:800;letter-spacing:-.025em}
 .band{padding-block:clamp(48px,7vw,104px);padding-inline:max(4vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 .rule{height:10px;background:var(--r)}
@@ -55,7 +56,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .nrow small{grid-column:2;color:var(--mut);font-size:14px}
 .ticker{background:var(--y);color:#111;overflow:hidden;padding:16px 0}
 .ticker .row{display:flex;gap:36px;width:max-content;animation:tick 30s linear infinite}
-.ticker span{font-family:"Black Han Sans",sans-serif;font-size:clamp(20px,2.4vw,28px);white-space:nowrap;display:flex;align-items:center;gap:36px}
+.ticker span{font-family:"Pretendard Variable",Pretendard,sans-serif;font-weight:800;letter-spacing:-.02em;font-size:clamp(20px,2.4vw,28px);white-space:nowrap;display:flex;align-items:center;gap:36px}
 .ticker span::after{content:"";width:16px;height:16px;border-radius:50%;background:#111}
 @keyframes tick{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.ticker .row{animation:none}html{scroll-behavior:auto}}
@@ -106,7 +107,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px 64px}
 .faq h2{font-size:clamp(56px,9vw,120px)}
 .faq details{border-bottom:1px solid #3a3734}
-.faq summary{list-style:none;cursor:pointer;font-family:"Black Han Sans",sans-serif;font-size:clamp(18px,1.9vw,22px);padding:20px 44px 20px 0;position:relative;min-height:44px}
+.faq summary{list-style:none;cursor:pointer;font-family:"Pretendard Variable",Pretendard,sans-serif;font-weight:800;letter-spacing:-.02em;font-size:clamp(18px,1.9vw,22px);padding:20px 44px 20px 0;position:relative;min-height:44px}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";position:absolute;right:4px;top:12px;font-family:Anton;font-size:32px;color:var(--y)}
 .faq details[open] summary::after{content:"−"}

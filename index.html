@@ -104,6 +104,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .val{border-top:8px solid;padding-top:20px}
 .val h3{font-size:clamp(21px,2.2vw,28px);line-height:1.2;margin-bottom:12px}
 .val p{color:#ddd6ce}
+.together{margin-top:clamp(28px,4vw,48px);max-width:60ch;font-size:clamp(17px,1.6vw,19px);color:#ddd6ce}
+.together strong{color:var(--y)}
+.culture .sign{margin-top:16px;font-size:clamp(17px,1.6vw,20px);font-weight:600}
 .faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px 64px}
 .faq h2{font-size:clamp(56px,9vw,120px)}
 .faq details{border-bottom:1px solid #3a3734}
@@ -141,7 +144,7 @@ footer .logo{font-size:56px;color:var(--ink)}
     <ul>
       <li><a href="#runs">정기런</a></li>
       <li><a href="#places">장소</a></li>
-      <li><a href="#promise">약속</a></li>
+      <li><a href="#promise">가치</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul>
   </div>
@@ -156,7 +159,7 @@ footer .logo{font-size:56px;color:var(--ink)}
       <span class="row">Crew</span>
     </h1>
     <div class="sub">
-      <p>각자의 동네에서 달리고, 단톡방에 인증하고, 한 달에 두 번은 다 같이 모여 달려요.</p>
+      <p>각자의 동네에서 달리고, 카카오 오픈톡방에 인증하고, 한 달에 두 번은 다 같이 모여 달려요.</p>
       <section class="next" aria-labelledby="nxh">
         <h2 id="nxh">Next runs</h2>
         <div id="nextlist"></div>
@@ -187,7 +190,7 @@ footer .logo{font-size:56px;color:var(--ink)}
   <div class="wrap">
     <div class="sec-h">
       <h2 class="en">Our runs</h2>
-      <p>평소엔 각자, 한 달에 두 번은 같이. 정기런은 2027년 1월부터 시작해요. <strong>정기런은 필수가 아니에요.</strong> 나오고 싶은 날만 나오면 돼요. 일정이 바뀌면 인스타그램과 단톡방에 먼저 공지합니다.</p>
+      <p>평소엔 각자, 한 달에 두 번은 같이. 정기런은 2027년 1월부터 시작해요. <strong>정기런은 필수가 아니에요.</strong> 나오고 싶은 날만 나오면 돼요. 일정이 바뀌면 인스타그램과 카카오 오픈톡방에 먼저 공지합니다.</p>
     </div>
     <div class="runs-grid">
       <div>
@@ -195,15 +198,15 @@ footer .logo{font-size:56px;color:var(--ink)}
           <details open>
             <summary><span class="sw" style="background:var(--y)"></span><h3 class="ko">동네 런 인증</h3><span class="pl" aria-hidden="true">+</span></summary>
             <div class="body">
-              <p>언제든, 어디서든, 혼자 달리고 단톡방에 기록을 올려요. 러닝 앱 캡처든 풍경 사진이든 좋아요.</p>
-              <dl><dt>언제</dt><dd>매일, 원할 때</dd><dt>어디서</dt><dd>자신의 동네</dd><dt>인증</dt><dd>단톡방에 기록 사진 한 장</dd></dl>
+              <p>운동이 습관이 되도록 일주일에 한 번은 꼭 인증해요. 각자의 동네에서 5분 이상 걷거나 달리고, 카카오 오픈톡방에 인증샷과 소감 한마디를 올려요.</p>
+              <dl><dt>주기</dt><dd>주 1회 (매주 월요일–일요일)</dd><dt>운동</dt><dd>걷기, 달리기 · 대체 운동: 계단 운동, 등산</dd><dt>인증</dt><dd>날짜·운동 시간·거리가 보이는 앱 화면 + 소감 한마디</dd><dt>쉬는 주</dt><dd>주간 프리패스 월 1회</dd></dl>
             </div>
           </details>
           <details>
             <summary><span class="sw" style="background:var(--r)"></span><h3 class="ko">여의도공원 정기런</h3><span class="pl" aria-hidden="true">+</span></summary>
             <div class="body">
               <p>여의도공원 순환 코스를 5–7km 달려요. 6분 30초 조와 8분 조, 두 페이스로 나눠 뛰니 내 속도에 맞는 조를 고르면 돼요.</p>
-              <dl><dt>언제</dt><dd>2027년 1월부터, 매월 둘째 주 수요일 19:30</dd><dt>모이는 곳</dt><dd>단톡방 공지</dd><dt>거리</dt><dd>5–7km</dd><dt>페이스</dt><dd>6:30/km 조 · 8:00/km 조</dd></dl>
+              <dl><dt>언제</dt><dd>2027년 1월부터, 매월 둘째 주 수요일 19:30</dd><dt>모이는 곳</dt><dd>오픈톡방 공지</dd><dt>거리</dt><dd>5–7km</dd><dt>페이스</dt><dd>6:30/km 조 · 8:00/km 조</dd></dl>
             </div>
           </details>
           <details>
@@ -229,7 +232,7 @@ footer .logo{font-size:56px;color:var(--ink)}
         <span class="k" style="background:var(--y)">둘째 주 수요일 · 5–7km</span>
         <h3 class="ko">여의도<br>공원</h3>
         <p>평평하고 넓은 순환로라 처음 오는 분도 길 잃을 걱정 없이 달릴 수 있어요. 6:30 조와 8:00 조로 나눠 뛰어요.</p>
-        <ul><li>19:30 시작, 집결지는 단톡방에 공지해요</li><li>5호선·9호선 여의도역에서 걸어서 5분</li><li>공원 화장실·음수대 이용</li></ul>
+        <ul><li>19:30 시작, 집결지는 오픈톡방에 공지해요</li><li>5호선·9호선 여의도역에서 걸어서 5분</li><li>공원 화장실·음수대 이용</li></ul>
       </article>
       <article class="place">
         <img src="img/run-1.jpg" alt="맑은 하늘 아래 달리는 러너의 흑백 모션 블러 사진" loading="lazy" style="object-position:50% 30%">
@@ -244,12 +247,13 @@ footer .logo{font-size:56px;color:var(--ink)}
 
 <section class="band" id="promise" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-h"><h2 class="en">Crew promise</h2><p>모두가 편하게 달리도록 크루가 함께 지키는 약속이에요.</p></div>
+    <div class="sec-h"><h2 class="en">Our values</h2><p>우리는 단순히 달리는 것을 넘어, 다음의 세 가지 가치를 지향합니다.</p></div>
     <div class="vals">
-      <div class="val" style="border-color:var(--r)"><h3 class="ko">뭐든 물어보세요</h3><p>페이스 맞추는 법, 러닝화 고르기, 첫 10km 준비까지. 단톡방에 물어보면 먼저 뛰어 본 크루가 답해 줘요.</p></div>
-      <div class="val" style="border-color:var(--y)"><h3 class="ko">혼자 뛰어도 혼자가 아니에요</h3><p>오늘 달린 기록을 올리면 누군가 꼭 반응해요. 거리도 속도도 상관없어요. 1km도 인증입니다.</p></div>
-      <div class="val" style="border-color:var(--ink)"><h3 class="ko">사진은 동의가 먼저</h3><p>단체 사진은 찍기 전에 물어보고, 얼굴이 나오지 않길 원하면 빼거나 가려서 올려요. 닉네임만으로 활동해도 괜찮습니다.</p></div>
+      <div class="val" style="border-color:var(--r)"><h3 class="ko">포용</h3><p>서로의 차이를 존중하며 함께합니다.</p></div>
+      <div class="val" style="border-color:var(--y)"><h3 class="ko">격려</h3><p>각자의 작은 노력을 아낌없이 인정합니다.</p></div>
+      <div class="val" style="border-color:var(--ink)"><h3 class="ko">발전</h3><p>남이 아닌 ‘어제의 나’와 비교하며 나만의 속도로 변화를 만듭니다.</p></div>
     </div>
+    <p class="together">RWRC는 특정인이 아닌 <strong>‘우리 모두’</strong>가 주인공인 공간입니다. 주 1회 인증은 최소한의 약속일 뿐이에요. 가벼운 일상 공유와 따뜻한 격려로 서로의 페이스메이커가 되어 주세요. 모두가 참여할 때 우리 커뮤니티는 더 건강해집니다.</p>
   </div>
 </section>
 
@@ -257,12 +261,14 @@ footer .logo{font-size:56px;color:var(--ink)}
   <div class="wrap faq">
     <h2 class="en">FAQ</h2>
     <div>
-      <details open><summary>달리기를 한 번도 안 해 봤어요.</summary><p>괜찮아요. 여의도공원 8분 조는 걷기와 달리기를 섞어도 되고, 처음 몇 번은 3km만 뛰고 먼저 쉬어도 됩니다.</p></details>
+      <details open><summary>인증은 얼마나 자주 하나요?</summary><p>주 1회예요. 매주 월요일부터 일요일까지 중 하루, 5분 이상 운동하고 카카오 오픈톡방에 인증하면 돼요. 운동을 습관으로 만들기 위한 최소한의 약속입니다.</p></details>
+      <details><summary>인증은 어떻게 하나요?</summary><p>운동이 끝나면 인증샷과 운동 소감 한마디를 오픈톡방에 올려요. 인증샷에는 날짜, 운동 시간, 거리 기록이 보이는 앱 화면이 꼭 들어가야 해요.</p></details>
+      <details><summary>어떤 운동으로 인증할 수 있나요?</summary><p>기본은 걷기와 달리기예요. 계단 운동과 등산은 대체 운동으로 인정해요. 다만 월 3회의 인증을 모두 대체 운동으로 채울 수는 없어요.</p></details>
+      <details><summary>이번 주는 쉬고 싶어요.</summary><p>주간 프리패스를 쓰면 사유 없이 한 주 인증을 쉴 수 있어요. 한 달에 한 번 쓸 수 있고, 그 주 토요일 정오(12시)까지 인증방에 미리 알려 주세요. 예: “쇼타임 이번 주 휴식 사용”</p></details>
+      <details><summary>방학도 있나요?</summary><p>있어요. 연말·연초와 여름 휴가철은 공식 방학이라 다 함께 쉬면서 리프레시해요.</p></details>
+      <details><summary>정기런에 꼭 나가야 하나요?</summary><p>아니요, 필수가 아니에요. 정기런은 나오고 싶은 날만 나오면 되고, 주 1회 인증은 동네에서 혼자 뛰어도 충분해요. 처음 나올 때 미리 DM을 주시면 출발 전에 먼저 인사할게요.</p></details>
+      <details><summary>달리기를 한 번도 안 해 봤어요.</summary><p>괜찮아요. 걷기도 인증이 되니 5분 걷기부터 시작해도 돼요. 정기런에서는 여의도공원 8분 조가 걷기와 달리기를 섞어 뛰기 좋아요.</p></details>
       <details><summary>누가 참여할 수 있나요?</summary><p>여성 퀴어를 중심으로 모이는 크루예요. 스스로를 이 공동체의 일원으로 느끼는 분이라면 환영합니다. 정체성을 증명하거나 설명할 필요는 없어요.</p></details>
-      <details><summary>인증은 어떻게 하나요?</summary><p>달리고 나서 기록 화면이나 사진을 단톡방에 올리면 끝이에요. 짧아도, 걷다 뛰다 해도 괜찮아요.</p></details>
-      <details><summary>회비가 있나요?</summary><p>정기런 참여는 무료예요. 크루 티셔츠나 대회 단체 신청처럼 따로 드는 비용은 원하는 사람만 냅니다.</p></details>
-      <details><summary>비가 오면요?</summary><p>약한 비는 그대로 뛰어요. 호우·폭염·한파 특보가 있으면 전날 밤에 취소를 공지합니다.</p></details>
-      <details><summary>정기런에 꼭 나가야 하나요?</summary><p>아니요, 필수가 아니에요. 인증만 해도, 정기런만 나와도, 둘 다 해도 같은 크루예요. 처음 나올 때 미리 DM을 주시면 출발 전에 먼저 인사할게요.</p></details>
     </div>
   </div>
 </section>
@@ -270,7 +276,8 @@ footer .logo{font-size:56px;color:var(--ink)}
 <section class="culture band">
   <div class="wrap">
     <div>
-    <p class="state ko">각자의 길을 달리다가, 한 달에 두 번 같은 길에서 만나요.</p>
+    <p class="state ko">오늘도 당신의 발걸음을 응원합니다.</p>
+    <p class="sign">건강한 생활 습관, 이제 RWRC와 함께 더 활기차게 이어가요!</p>
     <div class="cta">
       <a class="btn" href="https://www.instagram.com/i_am_rwrc/" rel="noopener">인스타그램 DM</a>
     </div>
@@ -300,12 +307,12 @@ const nav=document.getElementById('nav');
 const onScroll=()=>nav.classList.toggle('solid',scrollY>40);
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-const t=["동네 런 인증","월 2회 정기런","여의도공원 정기런","양재천 정기런","정기런은 자유 참여","처음이어도 괜찮아요","오늘도 인증 완료","Rise and run"];
+const t=["동네 런 인증","월 2회 정기런","여의도공원 정기런","양재천 정기런","정기런은 자유 참여","처음이어도 괜찮아요","오늘도 인증 완료","주 1회 인증","Rise and run"];
 document.getElementById('tick').innerHTML=[...t,...t].map(x=>`<span>${x}</span>`).join('');
 
 const pad=n=>String(n).padStart(2,'0');
 const nth=(y,m,wd,k)=>{const d=new Date(y,m,1);const off=(wd-d.getDay()+7)%7;return new Date(y,m,1+off+(k-1)*7)};
-const plans=[{wd:3,k:2,h:19,m:30,name:"여의도공원 정기런",at:"19:30 · 집결지 단톡방 공지"},{wd:3,k:4,h:19,m:30,name:"양재천 정기런",at:"19:30 · 집결지 추후 공지"}];
+const plans=[{wd:3,k:2,h:19,m:30,name:"여의도공원 정기런",at:"19:30 · 집결지 오픈톡방 공지"},{wd:3,k:4,h:19,m:30,name:"양재천 정기런",at:"19:30 · 집결지 추후 공지"}];
 const now=new Date();const out=[];
 const launch=new Date(2027,0,1);const from=now>launch?now:launch;
 for(let i=0;i<3;i++){plans.forEach(p=>{const d=nth(from.getFullYear(),from.getMonth()+i,p.wd,p.k);d.setHours(p.h+2,p.m);if(d>from)out.push({d,p})})}

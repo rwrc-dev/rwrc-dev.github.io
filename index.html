@@ -202,7 +202,7 @@ footer .logo{font-size:56px;color:var(--ink)}
             <summary><span class="sw" style="background:var(--r)"></span><h3 class="ko">여의도공원 정기런</h3><span class="pl" aria-hidden="true">+</span></summary>
             <div class="body">
               <p>여의도공원 순환 코스를 5–7km 달려요. 6분 30초 조와 8분 조, 두 페이스로 나눠 뛰니 내 속도에 맞는 조를 고르면 돼요.</p>
-              <dl><dt>언제</dt><dd>매월 둘째 주 수요일 19:30</dd><dt>모이는 곳</dt><dd>여의도공원 중앙광장</dd><dt>거리</dt><dd>5–7km</dd><dt>페이스</dt><dd>6:30/km 조 · 8:00/km 조</dd></dl>
+              <dl><dt>언제</dt><dd>매월 둘째 주 수요일 19:30</dd><dt>모이는 곳</dt><dd>단톡방 공지</dd><dt>거리</dt><dd>5–7km</dd><dt>페이스</dt><dd>6:30/km 조 · 8:00/km 조</dd></dl>
             </div>
           </details>
           <details>
@@ -228,7 +228,7 @@ footer .logo{font-size:56px;color:var(--ink)}
         <span class="k" style="background:var(--y)">둘째 주 수요일 · 5–7km</span>
         <h3 class="ko">여의도<br>공원</h3>
         <p>평평하고 넓은 순환로라 처음 오는 분도 길 잃을 걱정 없이 달릴 수 있어요. 6:30 조와 8:00 조로 나눠 뛰어요.</p>
-        <ul><li>집결지: 여의도공원 중앙광장, 19:30</li><li>5호선·9호선 여의도역에서 걸어서 5분</li><li>공원 화장실·음수대 이용</li></ul>
+        <ul><li>19:30 시작, 집결지는 단톡방에 공지해요</li><li>5호선·9호선 여의도역에서 걸어서 5분</li><li>공원 화장실·음수대 이용</li></ul>
       </article>
       <article class="place">
         <img src="img/run-1.jpg" alt="맑은 하늘 아래 달리는 러너의 흑백 모션 블러 사진" loading="lazy" style="object-position:50% 30%">
@@ -304,7 +304,7 @@ document.getElementById('tick').innerHTML=[...t,...t].map(x=>`<span>${x}</span>`
 
 const pad=n=>String(n).padStart(2,'0');
 const nth=(y,m,wd,k)=>{const d=new Date(y,m,1);const off=(wd-d.getDay()+7)%7;return new Date(y,m,1+off+(k-1)*7)};
-const plans=[{wd:3,k:2,h:19,m:30,name:"여의도공원 정기런",at:"중앙광장 19:30"},{wd:3,k:4,h:19,m:30,name:"양재천 정기런",at:"19:30 · 집결지 추후 공지"}];
+const plans=[{wd:3,k:2,h:19,m:30,name:"여의도공원 정기런",at:"19:30 · 집결지 단톡방 공지"},{wd:3,k:4,h:19,m:30,name:"양재천 정기런",at:"19:30 · 집결지 추후 공지"}];
 const now=new Date();const out=[];
 for(let i=0;i<3;i++){plans.forEach(p=>{const d=nth(now.getFullYear(),now.getMonth()+i,p.wd,p.k);d.setHours(p.h+2,p.m);if(d>now)out.push({d,p})})}
 out.sort((a,b)=>a.d-b.d);

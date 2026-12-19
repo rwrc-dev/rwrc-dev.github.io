@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RWRC 레인보우 우먼 런 크루</title>
-<meta name="claude:search" content="여성 퀴어 러닝 크루 RWRC(Rainbow Woman Run Crew)를 소개하는 원페이지 웹사이트입니다. 달리는 러너의 흐릿한 모션 사진을 화면 가득 깔고 그 위에 거대한 대문자 제목을 얹었으며, 다음 정기런 날짜, 정기런 두 종류, 장소, 크루 약속, 자주 묻는 질문, 하단 고정 신청 버튼이 있습니다. 동네 런 인증과 월 2회 정기런을 소개하는, 피트니스 클럽 랜딩 페이지 같은 굵은 포스터 스타일입니다.">
+<title>RWRC 라이징 우먼 러닝 크루</title>
+<meta name="claude:search" content="여성 퀴어 러닝 크루 RWRC(Rising Women Running Crew)를 소개하는 원페이지 웹사이트입니다. 새벽, 떠오르는 해가 컨셉입니다. 달리는 러너의 흐릿한 모션 사진을 화면 가득 깔고 그 위에 거대한 대문자 제목을 얹었으며, 다음 정기런 날짜, 정기런 두 종류, 장소, 크루 약속, 자주 묻는 질문, 하단 고정 신청 버튼이 있습니다. 동네 런 인증과 월 2회 정기런을 소개하는, 피트니스 클럽 랜딩 페이지 같은 굵은 포스터 스타일입니다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Black+Han+Sans&family=Gothic+A1:wght@400;600;800&display=swap" rel="stylesheet">
@@ -12,14 +12,15 @@
 /* VOICE occasion: 크루 랜딩, 굵고 크게, 자부심 있는 포스터
    IDEA 레이스 사진 한 장 위에 찍힌 대회 포스터: 모션 블러 사진 + 거대한 대문자
    PICTURE 화면 전체를 채우는 달리는 러너 사진, 그 위 제목과 다음 정기런
-   COLOUR 검정 #0d0d0d 바탕, 흰 글자, 노랑 포인트, 무지개 6색은 띠와 강조에만
+   COLOUR 검정·노랑·빨강 세 색만. 사진은 흑백, 글자는 흰색, 강조는 노랑과 빨강
    TYPE Anton(영문 대문자) + Black Han Sans(한글 제목) + Gothic A1 본문
    LAYOUT 첫 화면 사진 풀블리드에 제목 / 폰은 제목→다음 정기런, 사진은 배경 */
-:root{color-scheme:dark;--bg:#0d0d0d;--ink:#f7f4ef;--mut:#b4aea6;--line:#2a2826;--r:#e8413c;--o:#f58a1f;--y:#f6d23a;--g:#2fae5b;--b:#2b6fe0;--v:#8b45c9}
+:root{color-scheme:dark;--bg:#0d0d0d;--ink:#f7f4ef;--mut:#b4aea6;--line:#2a2826;--r:#e8413c;--y:#f6d23a}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:70px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Gothic A1",system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
 img{max-width:100%;display:block}
+.runs-grid img,.place>img,.culture img{filter:grayscale(1) contrast(1.08)}
 a{color:inherit}
 p{margin:0}
 h1,h2,h3{margin:0;font-weight:400;line-height:.95;text-wrap:balance}
@@ -27,7 +28,7 @@ h1,h2,h3{margin:0;font-weight:400;line-height:.95;text-wrap:balance}
 .ko{font-family:"Black Han Sans","Gothic A1",sans-serif;font-weight:400;letter-spacing:-.01em}
 .band{padding-block:clamp(48px,7vw,104px);padding-inline:max(4vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-.rule{display:flex;height:10px}.rule i{flex:1}
+.rule{height:10px;background:var(--r)}
 nav{position:fixed;top:0;left:0;right:0;z-index:10;background:linear-gradient(rgba(13,13,13,.75),rgba(13,13,13,0));transition:background .25s}
 nav.solid{background:rgba(13,13,13,.94);backdrop-filter:blur(8px)}
 nav .wrap{display:flex;align-items:center;gap:12px 28px;flex-wrap:wrap;padding:14px max(4vw,16px)}
@@ -38,10 +39,10 @@ nav ul a{font-family:Anton;text-transform:uppercase;font-size:17px;text-decorati
 nav ul a:hover{color:var(--y)}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--y);outline-offset:3px}
 .hero{position:relative;min-height:min(100svh,980px);display:grid;align-items:end;overflow:hidden;isolation:isolate}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% 40%;z-index:-2;filter:grayscale(.15) contrast(1.05)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% 40%;z-index:-2;filter:grayscale(1) contrast(1.1)}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(13,13,13,.25) 0%,rgba(13,13,13,.15) 35%,rgba(13,13,13,.75) 78%,#0d0d0d 100%)}
 .hero .in{padding:120px max(4vw,16px) clamp(28px,4vw,48px);width:100%;max-width:1320px;margin:0 auto}
-.hero h1{font-size:clamp(52px,13.4vw,196px);line-height:.86;text-align:center;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero h1{font-size:clamp(46px,11.5vw,172px);line-height:.86;text-align:center;text-shadow:0 2px 30px rgba(0,0,0,.35)}
 .hero h1 .row{display:block;white-space:nowrap}
 .swap{display:inline-block;color:var(--y);min-width:4ch;text-align:left}
 .hero .sub{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 48px;align-items:end;margin-top:clamp(22px,3vw,40px)}
@@ -65,6 +66,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .photo::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(13,13,13,0) 35%,rgba(13,13,13,.82) 100%)}
 .huge{font-size:clamp(72px,16vw,232px);line-height:.84;padding:0 max(4vw,16px) clamp(28px,4vw,56px);max-width:1320px;margin:0 auto;width:100%}
 .huge .out{color:transparent;-webkit-text-stroke:2px var(--ink)}
+.poster{background:var(--y);color:#111;padding:clamp(40px,6vw,88px) max(4vw,16px)}
+.pin{max-width:640px;margin:0 auto;text-align:center}
+.ptype{position:relative;line-height:.8}
+.ptype .big{display:block;font-size:clamp(120px,30vw,300px);color:#111;letter-spacing:.01em}
+.pcap{margin-top:18px;font-size:clamp(16px,1.8vw,20px);letter-spacing:.04em}
 .sec-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:28px}
 .sec-h h2{font-size:clamp(48px,8vw,104px)}
 .sec-h p{color:var(--mut);max-width:44ch}
@@ -128,7 +134,7 @@ footer .logo{font-size:56px;color:var(--ink)}
 <nav id="nav" aria-label="주 메뉴">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="RWRC 처음으로">
-      <svg viewBox="0 0 30 30" aria-hidden="true"><path d="M3 22a12 12 0 0 1 24 0" fill="none" stroke="#e8413c" stroke-width="3"/><path d="M6.5 22a8.5 8.5 0 0 1 17 0" fill="none" stroke="#f6d23a" stroke-width="3"/><path d="M10 22a5 5 0 0 1 10 0" fill="none" stroke="#2b6fe0" stroke-width="3"/></svg>
+      <svg viewBox="0 0 30 30" aria-hidden="true"><path d="M6 22a9 9 0 0 1 18 0z" fill="#f6d23a"/><path d="M15 4v5M5 8l3 3M25 8l-3 3" stroke="#f6d23a" stroke-width="2.6" stroke-linecap="round"/><path d="M2 24h26" stroke="#e8413c" stroke-width="3" stroke-linecap="round"/></svg>
       RWRC
     </a>
     <ul>
@@ -143,9 +149,9 @@ footer .logo{font-size:56px;color:var(--ink)}
 <header class="hero" id="top">
   <img src="img/run-2.jpg" alt="트랙 위를 달리는 러너, 배경이 옆으로 흐르는 모션 블러 사진">
   <div class="in">
-    <h1 class="en" aria-label="Rainbow Woman Run Crew">
-      <span class="row">Rainbow</span>
-      <span class="row">Woman <span class="swap" id="swap">Run</span></span>
+    <h1 class="en" aria-label="Rising Women Running Crew">
+      <span class="row">Rising</span>
+      <span class="row">Women <span class="swap" id="swap">Running</span></span>
       <span class="row">Crew</span>
     </h1>
     <div class="sub">
@@ -157,19 +163,23 @@ footer .logo{font-size:56px;color:var(--ink)}
     </div>
   </div>
 </header>
-<div class="rule" aria-hidden="true"><i style="background:var(--r)"></i><i style="background:var(--o)"></i><i style="background:var(--y)"></i><i style="background:var(--g)"></i><i style="background:var(--b)"></i><i style="background:var(--v)"></i></div>
+<div class="rule" aria-hidden="true"></div>
 
 <section class="band" aria-label="크루 소개">
   <div class="wrap">
-    <p class="state ko">한 달에 두 번,<br><em style="background:var(--y)">여의도공원</em>에서,<br><em style="background:var(--g)">교대 트랙</em>에서,<br>그리고 <em style="background:var(--b);color:#fff">자신의 동네</em>에서,<br>처음이어도, 느려도, <em style="background:var(--o)">여기선 같은 크루</em>예요.</p>
+    <p class="state ko">한 달에 두 번,<br><em style="background:var(--y)">여의도공원</em>에서,<br><em style="background:var(--r);color:#fff">교대 트랙</em>에서,<br>그리고 <em style="background:var(--y)">자신의 동네</em>에서,<br>처음이어도, 느려도, <em style="background:var(--r);color:#fff">여기선 같은 크루</em>예요.</p>
   </div>
 </section>
 
 <div class="ticker" aria-hidden="true"><div class="row" id="tick"></div></div>
 
-<section class="photo" aria-label="슬로건">
-  <img src="img/pride.jpg" alt="무지개 깃발과 풍선을 든 사람들이 행진하는 프라이드 퍼레이드 사진" loading="lazy">
-  <p class="huge en">Run loud<br><span class="out">Run proud</span></p>
+<section class="poster" aria-label="슬로건">
+  <div class="pin">
+    <div class="ptype">
+      <span class="big en">Rise</span>
+    </div>
+    <p class="pcap en">Rising Women Running Crew · Seoul</p>
+  </div>
 </section>
 
 <section class="band" id="runs">
@@ -189,14 +199,14 @@ footer .logo{font-size:56px;color:var(--ink)}
             </div>
           </details>
           <details>
-            <summary><span class="sw" style="background:var(--b)"></span><h3 class="ko">여의도공원 롱런</h3><span class="pl" aria-hidden="true">+</span></summary>
+            <summary><span class="sw" style="background:var(--r)"></span><h3 class="ko">여의도공원 롱런</h3><span class="pl" aria-hidden="true">+</span></summary>
             <div class="body">
               <p>공원 순환 코스와 한강 둔치를 이어 천천히 오래 달려요. 5km와 10km 두 그룹으로 나뉘고, 그룹마다 페이서가 끝까지 같이 뛰고, 맨 뒤에는 스위퍼가 함께해요. 끝나면 스트레칭하고 원하는 사람끼리 브런치.</p>
               <dl><dt>언제</dt><dd>매월 첫째 토요일 08:00</dd><dt>모이는 곳</dt><dd>여의도공원 문화의마당</dd><dt>거리</dt><dd>5km / 10km</dd><dt>속도</dt><dd>대화할 수 있는 편한 속도</dd></dl>
             </div>
           </details>
           <details>
-            <summary><span class="sw" style="background:var(--g)"></span><h3 class="ko">교대 트랙 세션</h3><span class="pl" aria-hidden="true">+</span></summary>
+            <summary><span class="sw" style="background:var(--ink)"></span><h3 class="ko">교대 트랙 세션</h3><span class="pl" aria-hidden="true">+</span></summary>
             <div class="body">
               <p>평일 저녁 트랙에서 짧고 굵게. 워밍업 후 400m·800m 인터벌을 각자 페이스대로 반복하고, 쿨다운으로 마무리해요. 트랙이 처음이면 레인 쓰는 법부터 알려 드립니다.</p>
               <dl><dt>언제</dt><dd>매월 셋째 수요일 20:00</dd><dt>모이는 곳</dt><dd>교대 운동장 트랙 입구</dd><dt>내용</dt><dd>인터벌 4–8회 + 쿨다운</dd><dt>속도</dt><dd>각자 목표 페이스</dd></dl>
@@ -223,7 +233,7 @@ footer .logo{font-size:56px;color:var(--ink)}
       </article>
       <article class="place">
         <img src="img/run-1.jpg" alt="맑은 하늘 아래 트랙 옆을 달리는 러너의 컬러 모션 블러 사진" loading="lazy" style="object-position:50% 30%">
-        <span class="k" style="background:var(--g)">셋째 수요일 · 트랙</span>
+        <span class="k" style="background:var(--r);color:#fff">셋째 수요일 · 트랙</span>
         <h3 class="ko">교대<br>트랙</h3>
         <p>400m 트랙이라 거리 재기가 쉬워요. 각자 페이스로 뛰어도 한 바퀴마다 다시 만납니다.</p>
         <ul><li>2호선·3호선 교대역 인근</li><li>트랙 이용 규칙은 현장 안내를 따릅니다</li></ul>
@@ -238,7 +248,7 @@ footer .logo{font-size:56px;color:var(--ink)}
     <div class="vals">
       <div class="val" style="border-color:var(--r)"><h3 class="ko">뭐든 물어보세요</h3><p>페이스 맞추는 법, 러닝화 고르기, 첫 10km 준비까지. 단톡방에 물어보면 먼저 뛰어 본 크루가 답해 줘요.</p></div>
       <div class="val" style="border-color:var(--y)"><h3 class="ko">혼자 뛰어도 혼자가 아니에요</h3><p>오늘 달린 기록을 올리면 누군가 꼭 반응해요. 거리도 속도도 상관없어요. 1km도 인증입니다.</p></div>
-      <div class="val" style="border-color:var(--b)"><h3 class="ko">사진은 동의가 먼저</h3><p>단체 사진은 찍기 전에 물어보고, 얼굴이 나오지 않길 원하면 빼거나 가려서 올려요. 닉네임만으로 활동해도 괜찮습니다.</p></div>
+      <div class="val" style="border-color:var(--ink)"><h3 class="ko">사진은 동의가 먼저</h3><p>단체 사진은 찍기 전에 물어보고, 얼굴이 나오지 않길 원하면 빼거나 가려서 올려요. 닉네임만으로 활동해도 괜찮습니다.</p></div>
     </div>
   </div>
 </section>
@@ -272,7 +282,7 @@ footer .logo{font-size:56px;color:var(--ink)}
 <footer>
   <div class="wrap">
     <span class="logo">RWRC</span>
-    <span>Rainbow Woman Run Crew · 서울 · 여의도공원 &amp; 교대 트랙 · Photos: Unsplash</span>
+    <span>Rising Women Running Crew · 서울 · 여의도공원 &amp; 교대 트랙 · Photos: Unsplash</span>
   </div>
 </footer>
 
@@ -280,7 +290,7 @@ footer .logo{font-size:56px;color:var(--ink)}
 
 <script>
 {
-const words=["Run","Crew","Pride","Track","Club"];
+const words=["Running","Rising","Daily","Together"];
 const sw=document.getElementById('swap');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 let wi=0;
@@ -290,7 +300,7 @@ const nav=document.getElementById('nav');
 const onScroll=()=>nav.classList.toggle('solid',scrollY>40);
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-const t=["동네 런 인증","월 2회 정기런","여의도공원 롱런","교대 트랙 인터벌","처음이어도 괜찮아요","오늘도 인증 완료","Run loud Run proud"];
+const t=["동네 런 인증","월 2회 정기런","여의도공원 롱런","교대 트랙 인터벌","처음이어도 괜찮아요","오늘도 인증 완료","Rise and run"];
 document.getElementById('tick').innerHTML=[...t,...t].map(x=>`<span>${x}</span>`).join('');
 
 const pad=n=>String(n).padStart(2,'0');

@@ -211,7 +211,7 @@ footer .logo{font-size:68px;color:var(--ink)}
             <summary><span class="sw" style="background:var(--a)"></span><h3 class="ko">여의도 정기런</h3><span class="pl" aria-hidden="true">+</span></summary>
             <div class="body">
               <p>여의도 공원 또는 여의도 한강공원을 달립니다.<br>5-10키로, 두 페이스 조(6분대, 7-8분대)로 운영합니다.<br>자신의 속도에 맞는 조를 선택하여 뛰면 됩니다.</p>
-              <dl><dt>언제</dt><dd>2027년 1월부터, 매월 둘째 주 수요일 19:30</dd><dt>모이는 곳</dt><dd>추후 공지</dd><dt>거리</dt><dd>5–10km</dd><dt>페이스</dt><dd>6분대 조 · 7–8분대 조</dd></dl>
+              <dl><dt>언제</dt><dd>2027년 1월부터, 매월 둘째 주 목요일 19:30</dd><dt>모이는 곳</dt><dd>추후 공지</dd><dt>거리</dt><dd>5–10km</dd><dt>페이스</dt><dd>6분대 조 · 7–8분대 조</dd></dl>
             </div>
           </details>
           <details>
@@ -247,7 +247,7 @@ footer .logo{font-size:68px;color:var(--ink)}
     <div class="places">
       <article class="place">
         <img src="img/run-5.jpg" alt="공원 분수 앞을 달리는 러너의 흑백 모션 블러 사진" loading="lazy" style="object-position:60% 50%">
-        <span class="k">둘째 주 수요일 · 5–10km</span>
+        <span class="k">둘째 주 목요일 · 5–10km</span>
         <h3 class="ko">여의도</h3>
         <p>여의도 공원과 한강공원을 달립니다.<br>넓고 평탄한 길이라 처음 오시는 분도<br>편하게 달릴 수 있습니다.</p>
         <ul><li>19:30 시작 · 집결지 추후 공지</li><li>6분대 조 · 7–8분대 조</li></ul>
@@ -321,7 +321,7 @@ document.getElementById('tick').innerHTML=[...t,...t].map(x=>`<span>${x}</span>`
 
 const pad=n=>String(n).padStart(2,'0');
 const nth=(y,m,wd,k)=>{const d=new Date(y,m,1);const off=(wd-d.getDay()+7)%7;return new Date(y,m,1+off+(k-1)*7)};
-const plans=[{wd:3,k:2,h:19,m:30,name:"여의도 정기런",at:"19:30 · 집결지 추후 공지"},{wd:3,k:4,h:19,m:30,name:"양재천 정기런",at:"19:30 · 집결지 추후 공지"}];
+const plans=[{wd:4,k:2,h:19,m:30,name:"여의도 정기런",at:"19:30 · 집결지 추후 공지"},{wd:3,k:4,h:19,m:30,name:"양재천 정기런",at:"19:30 · 집결지 추후 공지"}];
 const now=new Date();const out=[];
 const launch=new Date(2027,0,1);const from=now>launch?now:launch;
 for(let i=0;i<3;i++){plans.forEach(p=>{const d=nth(from.getFullYear(),from.getMonth()+i,p.wd,p.k);d.setHours(p.h+2,p.m);if(d>from)out.push({d,p})})}

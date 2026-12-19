@@ -14,7 +14,7 @@
 /* VOICE occasion: 크루 랜딩, 굵고 크게, 자부심 있는 포스터
    IDEA 레이스 사진 한 장 위에 찍힌 대회 포스터: 모션 블러 사진 + 거대한 대문자
    PICTURE 화면 전체를 채우는 달리는 러너 사진, 그 위 제목과 다음 정기런
-   COLOUR 모드마다 두 색만. 다크 모드는 검정+노랑, 일반 모드는 흰색+빨강. 하이라이트 없음, 사진은 흑백
+   COLOUR 모드마다 두 색만. 다크 모드는 검정+노랑, 라이트 모드는 흰색+빨강. 하이라이트 없음, 사진은 흑백
    TYPE Teko 600(영문 대문자) + Pretendard 800(한글 제목) + Pretendard 본문
    LAYOUT 첫 화면 사진 풀블리드에 제목 / 폰은 제목→다음 정기런, 사진은 배경 */
 :root{color-scheme:dark;--bg:#0d0d0d;--ink:#f7f4ef;--mut:#b4aea6;--line:#3a3734;--body:#ddd6ce;--navbg:rgba(13,13,13,.94);--a:#f6d23a;--on-a:#111}
@@ -151,7 +151,7 @@ footer .logo{font-size:68px;color:var(--ink)}
       <li><a href="#promise">VALUE</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul>
-    <button class="mode" id="mode" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="currentColor"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span id="modeLabel">NORMAL MODE</span></button>
+    <button class="mode" id="mode" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="currentColor"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span id="modeLabel">LIGHT MODE</span></button>
   </div>
 </nav>
 
@@ -164,7 +164,7 @@ footer .logo{font-size:68px;color:var(--ink)}
       <span class="row">Crew</span>
     </h1>
     <div class="sub">
-      <p>동네에서 달리고<br>카카오 오픈 채팅방에서 인증하고<br>한 달에 두 번 같이 달립니다</p>
+      <p>우리는 2021년부터 함께 한<br>퀴어 여성 러닝 크루입니다<br>동네에서 달리고<br>카카오 오픈 채팅방에서 인증하고<br>한 달에 두 번 같이 달립니다</p>
       <section class="next" aria-labelledby="nxh">
         <h2 id="nxh">Next runs</h2>
         <div id="nextlist"></div>
@@ -176,7 +176,7 @@ footer .logo{font-size:68px;color:var(--ink)}
 
 <section class="band" aria-label="크루 소개">
   <div class="wrap">
-    <p class="state ko">여의도에서<br>양재천에서<br>그리고 자신의 동네에서<br>처음이어도, 느려도, 우리는 같은 팀</p>
+    <p class="state ko">여의도에서<br>양재천에서<br>어느 동네에서<br>함께 달리고 또 소통해요</p>
   </div>
 </section>
 
@@ -204,7 +204,7 @@ footer .logo{font-size:68px;color:var(--ink)}
             <summary><span class="sw" style="background:var(--a)"></span><h3 class="ko">동네 러닝 인증</h3><span class="pl" aria-hidden="true">+</span></summary>
             <div class="body">
               <p>일주일에 한 번 인증합니다.<br>각자의 동네에서 5분 이상 걷거나 달린 뒤, 카카오 오픈 채팅방에 인증샷과 소감을 올립니다.</p>
-              <dl><dt>주기</dt><dd>주 1회 (매주 월요일–일요일)</dd><dt>운동</dt><dd>걷기, 달리기 · 대체 운동: 계단 운동, 등산</dd><dt>인증</dt><dd>날짜·운동 시간·거리가 보이는 앱 화면 + 소감 한마디</dd><dt>쉬는 주</dt><dd>주간 프리패스 월 1회</dd></dl>
+              <dl><dt>주기</dt><dd>주 1회</dd><dt>운동</dt><dd>걷기, 달리기 · 대체 운동: 계단 운동, 등산</dd><dt>인증</dt><dd>날짜·운동 시간·거리가 보이는 앱 화면 + 소감 한마디</dd><dt>쉬는 주</dt><dd>주간 프리패스 월 1회</dd></dl>
             </div>
           </details>
           <details>
@@ -219,6 +219,20 @@ footer .logo{font-size:68px;color:var(--ink)}
             <div class="body">
               <p>양재천을 달립니다.<br>5-10키로, 두 페이스 조(6분대, 7-8분대)로 운영합니다.<br>자신의 속도에 맞는 조를 선택하여 뛰면 됩니다.</p>
               <dl><dt>언제</dt><dd>2027년 1월부터, 매월 넷째 주 수요일 19:30</dd><dt>모이는 곳</dt><dd>추후 공지</dd><dt>거리</dt><dd>5–10km</dd><dt>페이스</dt><dd>6분대 조 · 7–8분대 조</dd></dl>
+            </div>
+          </details>
+          <details>
+            <summary><span class="sw" style="background:var(--a)"></span><h3 class="ko">동네 번개</h3><span class="pl" aria-hidden="true">+</span></summary>
+            <div class="body">
+              <p>서울 정기런 참여가 어려운 분은 각자의 동네에서 번개를 열어도 됩니다.<br>카카오 오픈 채팅방에 시간과 장소를 올리면 가까운 크루원과 함께 달릴 수 있습니다.</p>
+              <dl><dt>언제</dt><dd>원하는 날, 원하는 시간</dd><dt>어디서</dt><dd>자신의 동네</dd><dt>공지</dt><dd>카카오 오픈 채팅방</dd></dl>
+            </div>
+          </details>
+          <details>
+            <summary><span class="sw" style="background:var(--a)"></span><h3 class="ko">대회 준비</h3><span class="pl" aria-hidden="true">+</span></summary>
+            <div class="body">
+              <p>러닝 대회도 함께 준비할 수 있습니다.<br>나가고 싶은 대회를 공유하고, 훈련 기록과 노하우를 나누며 함께 완주를 준비합니다.</p>
+              <dl><dt>대회</dt><dd>5km부터 풀코스까지, 관심 있는 대회 누구나</dd><dt>방법</dt><dd>카카오 오픈 채팅방에서 대회 공유·훈련 기록 나누기</dd></dl>
             </div>
           </details>
         </div>
@@ -257,7 +271,7 @@ footer .logo{font-size:68px;color:var(--ink)}
       <div class="val" style="border-color:var(--a)"><h3 class="ko">격려</h3><p>각자의 작은 노력을 아낌없이 인정합니다.</p></div>
       <div class="val" style="border-color:var(--a)"><h3 class="ko">발전</h3><p>나만의 속도로 달립니다</p></div>
     </div>
-    <p class="together">RWRC는 특정인이 아닌 <strong>‘우리 모두’</strong>가 주인공인 공간입니다.<br>주 1회 인증은 최소한의 약속입니다.<br>가벼운 일상 공유와 따뜻한 격려로 서로의 페이스메이커가 되어 주시기 바랍니다.<br>모두가 참여할 때 우리 커뮤니티는 더 건강해집니다.</p>
+    <p class="together">주 1회 인증은 최소한의 약속입니다.<br>가벼운 일상 공유와 따뜻한 격려로 서로의 페이스메이커가 되어 주시기 바랍니다.</p>
   </div>
 </section>
 
@@ -272,21 +286,9 @@ footer .logo{font-size:68px;color:var(--ink)}
       <details><summary>방학도 있나요?</summary><p>있습니다.<br>연말·연초와 여름 휴가철은 공식 방학으로, 다 함께 쉬며 재정비하는 기간입니다.</p></details>
       <details><summary>정기런에 꼭 나가야 하나요?</summary><p>필수가 아닙니다.<br>정기런은 원하는 날에만 참여하시면 되며, 주 1회 인증은 동네에서 혼자 달려도 충분합니다.<br>처음 참여하실 때 미리 DM을 보내 주시면 출발 전에 먼저 인사드리겠습니다.</p></details>
       <details><summary>달리기가 처음인데 참여할 수 있나요?</summary><p>물론입니다.<br>걷기도 인증으로 인정되므로 5분 걷기부터 시작하셔도 됩니다.<br>정기런에서는 7–8분대 조가 걷기와 달리기를 섞어 달리기에 적합합니다.</p></details>
+      <details><summary>서울에 살지 않아도 참여할 수 있나요?</summary><p>물론입니다.<br>주 1회 인증은 어디서든 할 수 있습니다.<br>서울 정기런 참여가 어려우면 각자의 동네에서 번개를 열어 함께 달리셔도 됩니다.</p></details>
       <details><summary>누가 참여할 수 있나요?</summary><p>여성 퀴어를 중심으로 모이는 크루입니다.<br>스스로를 이 공동체의 일원으로 느끼는 분이라면 누구든 환영합니다.<br>정체성을 증명하거나 설명하실 필요는 없습니다.</p></details>
     </div>
-  </div>
-</section>
-
-<section class="culture band">
-  <div class="wrap">
-    <div>
-    <p class="state ko">오늘도 당신의 발걸음을<br>응원합니다.</p>
-    <p class="sign">건강한 생활 습관,<br>이제 RWRC와 함께 더 활기차게 이어가시기 바랍니다.</p>
-    <div class="cta">
-      <a class="btn" href="https://www.instagram.com/i_am_rwrc/" rel="noopener">인스타그램 DM</a>
-    </div>
-    </div>
-    <img src="img/run-3.jpg" alt="도로 위 흰 선을 가로질러 달리는 러너의 흑백 모션 블러 사진" loading="lazy">
   </div>
 </section>
 
@@ -308,13 +310,13 @@ let wi=0;
 if(!reduce)setInterval(()=>{wi=(wi+1)%words.length;sw.textContent=words[wi]},1600);
 
 const root=document.documentElement,mb=document.getElementById('mode'),ml=document.getElementById('modeLabel');
-const paint=()=>{const light=root.dataset.theme==='light';mb.setAttribute('aria-pressed',String(light));ml.textContent=light?'DARK MODE':'NORMAL MODE';mb.setAttribute('aria-label',light?'다크 모드로 바꾸기':'일반 모드로 바꾸기')};
+const paint=()=>{const light=root.dataset.theme==='light';mb.setAttribute('aria-pressed',String(light));ml.textContent=light?'DARK MODE':'LIGHT MODE';mb.setAttribute('aria-label',light?'다크 모드로 바꾸기':'라이트 모드로 바꾸기')};
 mb.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='light'?'dark':'light';try{localStorage.setItem('rwrc-theme',root.dataset.theme)}catch(e){}paint()});paint();
 const nav=document.getElementById('nav');
 const onScroll=()=>nav.classList.toggle('solid',scrollY>40);
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-const t=["동네 러닝 인증","월 2회 정기런","여의도 정기런","양재천 정기런","정기런은 자유 참여","처음이어도 괜찮습니다","오늘도 인증 완료","주 1회 인증","Rise and run"];
+const t=["동네 러닝 인증","월 2회 정기런","여의도 정기런","양재천 정기런","정기런은 자유 참여","처음이어도 괜찮습니다","오늘도 인증 완료","주 1회 인증","동네 번개","대회 준비도 함께","Rise and run"];
 document.getElementById('tick').innerHTML=[...t,...t].map(x=>`<span>${x}</span>`).join('');
 
 const pad=n=>String(n).padStart(2,'0');

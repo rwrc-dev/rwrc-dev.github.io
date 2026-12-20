@@ -111,6 +111,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .place p{font-size:16px;max-width:38ch;min-height:calc(1.65em * 3)}
 .place ul{margin:0;padding-left:18px;font-size:15px;max-width:30ch}
 .vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.motto{margin:0 0 clamp(28px,4vw,48px);display:flex;flex-direction:column;gap:6px}.motto .en{font-size:clamp(40px,6vw,72px);line-height:.95;color:var(--a)}.motto .ko{font-size:clamp(18px,2vw,22px)}
+.vn{display:block;font-size:clamp(20px,2vw,24px);color:var(--a);margin-bottom:6px}.val p.vl{color:var(--ink);font-weight:700;margin-bottom:8px}
 .val{border-top:8px solid;padding-top:20px}
 .val h3{font-size:clamp(21px,2.2vw,28px);line-height:1.2;margin-bottom:12px}
 .val p{color:var(--body)}
@@ -272,10 +274,11 @@ footer .logo{font-size:68px;color:var(--ink)}
 <section class="band" id="promise" style="padding-top:0">
   <div class="wrap">
     <div class="sec-h"><h2 class="en">Value</h2><p>우리의 가치</p></div>
+    <p class="motto"><span class="en">Run together, rise together.</span><span class="ko">함께 달리고, 함께 성장하다.</span></p>
     <div class="vals">
-      <div class="val" style="border-color:var(--a)"><h3 class="ko">포용</h3><p>서로의 차이를 존중하며 함께합니다.</p></div>
-      <div class="val" style="border-color:var(--a)"><h3 class="ko">격려</h3><p>각자의 작은 노력을 아낌없이 인정합니다.</p></div>
-      <div class="val" style="border-color:var(--a)"><h3 class="ko">발전</h3><p>나만의 속도로 달립니다</p></div>
+      <div class="val" style="border-color:var(--a)"><span class="en vn">01 Inclusion</span><h3 class="ko">포용</h3><p class="vl">누구나 자신의 색깔과 페이스로 달릴 수 있다.</p><p>기록과 실력으로 사람을 구분하지 않는다.<br>초보 러너부터 마라토너까지 서로의 다름을 존중한다.</p></div>
+      <div class="val" style="border-color:var(--a)"><span class="en vn">02 Sisterhood</span><h3 class="ko">연대</h3><p class="vl">혼자 달릴 때보다 함께 달릴 때 더 멀리 갈 수 있다.</p><p>서로를 응원하고 격려하며, 경쟁보다는 함께 성장하는 즐거움을 나눈다.</p></div>
+      <div class="val" style="border-color:var(--a)"><span class="en vn">03 Growth</span><h3 class="ko">성장</h3><p class="vl">어제의 나보다 조금 더 나아지는 것.</p><p>누군가의 기록이 아닌 자신의 어제와 비교하며, 각자의 목표를 향해 꾸준히 나아간다.</p></div>
     </div>
     <p class="together">주 1회 인증은 최소한의 약속입니다.<br>가벼운 일상 공유와 따뜻한 격려로 서로의 페이스메이커가 되어 주시기 바랍니다.</p>
   </div>
